@@ -1,6 +1,6 @@
 # Print the numbers from 1 to 30
 print("Numbers from 1 to 20" )
-for n in range(20):
+for n in range(1,21):
     print(n)
 
 
