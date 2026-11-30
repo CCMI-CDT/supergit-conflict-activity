@@ -16,7 +16,7 @@ while n < 100:
 # Print square numbers
 print ( "Square numbers" )
 for square_root in (range(1,20)):
-    square=square_root^2
+    square=square_root**2
     print(square) 
 
 
