@@ -28,6 +28,6 @@ peint ("Square roots")
 square  =   -1
 while (square < 30):
     print(
-                square^1/2
+                square**1/2
     )
     square  +=1
