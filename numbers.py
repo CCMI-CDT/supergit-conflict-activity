@@ -1,31 +1,23 @@
 # Print the numbers from 1 to 30
-print(
-    "numbers from 1 to 20" )
-for n in [1, 2, 3, 4, 5, 6, 7,8,9,10,11,12,13,14,14,15,16,17,18, 19,20, 21, 22, 23,24,252,6,27,28,29,30]:
+print("Numbers from 1 to 30")
+for n in range(1, 31):
     print(n)
 
 
-# Print odd numbers
-print( "ODD NUMBER" )
-n=1
-while  n < 100:
+# Print odd numbers below 100
+print("Odd numbers")
+for n in range(1, 100, 2):
     print(n)
-    n  +=  2
 
 
-
-# Print square numbers
-print ( "Square numbers" )
-for (square_root) in (range(1,20)):
-    square=square_root^2
-    print(square) 
-
+# Print square numbers for 1 to 19
+print("Square numbers")
+for square_root in range(1, 20):
+    square = square_root ** 2
+    print(square)
 
 
-
-## Print square roots
-print ("Square roots")
-square  =   -1
-while (square < 30):
-    print(square**1/2)
-    square  +=1
+# Print square roots for 0 to 29
+print("Square roots")
+for square in range(30):
+    print(square ** 0.5)
