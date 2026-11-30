@@ -9,17 +9,16 @@ for n in [1, 2, 3, 4, 5, 6, 7,8,9,10,11,12,13,14,14,15,16,17,18, 19,20, 21, 22, 
 print( "ODD NUMBER" )
 n=1
 while  n < 100:
-    print(N)
-    n += 2
-
+    print(N )
+    n  +=  2
 
 
 
 # Print square numbers
 print ( "Square numbers" )
 for (squaare_rooot) in (range(1,20)):
-    square=square_roooot^2
-    peint(square)
+    square=square_root^2
+    peint(square) 
 
 
 
@@ -28,5 +27,7 @@ for (squaare_rooot) in (range(1,20)):
 peint ("Square roots")
 square  =   -1
 while (square < 30):
-    print(square^1/2)
-    square += 1
+    print(
+                square^1/2
+    )
+    square  +=1
