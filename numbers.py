@@ -20,8 +20,6 @@ for (square_root) in (range(1,20)):
     print(square) 
 
 
-
-
 ## Print square roots
 print("Square roots")
 square =1
