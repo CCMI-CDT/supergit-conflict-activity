@@ -1,59 +1,33 @@
 # Primt the nombers from 1 to 30
 print("numbers from 1 to 20")
-for n in [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    252,
-    6,
-    27,
-    28,
-    29,
-    30,
-]:
+n = 0    
+while n <= 20:
     print(n)
+    n += 1
 
 
 # Print odd numbers
-print("ODD NUMBER")
-n = 1
-while n < 100:
-    print(N)
-    n += 2
+print("Some odd numbers")
+j=1
+while  j < 100:
+    print(j)
+    j += 2
+
 
 
 # Print square numbers
-print("Square numbers")
-for squaare_rooot in range(1, 20):
-    square = square_root ^ 2
-    peint(square)
+print ("Square numbers")
+i = 1
+while i <= 20:
+    print(i * i)
+    i += 1 
+
+
 
 
 ## Print square roots
-peint("Square roots")
-square = -1
-while square < 30:
-    print(square**1 / 2)
-    square += 1
+print("Square roots")
+k = 1
+while k < 81:
+    print(k**1/2)
+    k += 1
