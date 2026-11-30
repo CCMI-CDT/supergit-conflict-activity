@@ -24,7 +24,7 @@ for (square_root) in (range(1,20)):
 
 ## Print square roots
 print("Square roots")
-square =-1
+square =1
 while (square < 30):
-    print(square**1/2)
+    print(square**(1/2))
     square  +=1
